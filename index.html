@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcards Study App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Flashcards Study App</h1>
+
+    <div class="layout">
+      <!-- LEFT PANEL: DECKS -->
+      <section class="panel">
+        <h2>Decks</h2>
+        <div id="deckAlert" class="alert hidden"></div>
+
+        <div class="input-row">
+          <input type="text" id="deckNameInput" placeholder="e.g., Git terms" />
+          <button type="button" id="addDeckBtn">Add Deck</button>
+        </div>
+
+        <ul id="deckList" class="list"></ul>
+      </section>
+
+      <!-- RIGHT PANEL: FLASHCARDS -->
+      <section class="panel">
+        <h2 id="activeDeckTitle">Select or create a deck</h2>
+        <div id="cardAlert" class="alert hidden"></div>
+
+        <form id="cardForm">
+          <div class="field">
+            <input type="text" id="questionInput" placeholder="Question (e.g., What does git commit do?)" />
+          </div>
+          <div class="field">
+            <input type="text" id="answerInput" placeholder="Answer (e.g., Saves staged changes to local repository)" />
+          </div>
+          <div class="input-row">
+            <button type="submit" id="saveCardBtn">Add Card</button>
+            <button type="button" id="cancelEditBtn" class="btn-secondary hidden">Cancel</button>
+          </div>
+        </form>
+
+        <hr />
+        <ul id="cardList" class="list"></ul>
+      </section>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
